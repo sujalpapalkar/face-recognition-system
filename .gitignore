@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+
+# InsightFace downloaded models (large, auto-downloaded on first run)
+~/.insightface/
+
+# FAISS index & embeddings (rebuilt from dataset)
+embeddings/
+
+# Dataset (personal face images — privacy)
+dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# macOS junk
+.DS_Store
+.AppleDouble
+
+# VS Code
+.vscode/
+
+# Env files
+.env
+*.env
